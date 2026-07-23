@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helena Estética Santo André | Especialista em Limpeza de Pele & Tratamentos Faciais</title>
+    <meta name="description" content="Especialista há 32 anos em limpeza de pele profunda em Santo André. Dermaplaning, microagulhamento, hidragloss e estética humanizada.">
+    
+    <!-- Google Fonts: Playfair Display for headers & Plus Jakarta Sans / Cormorant Garamond style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#FAF5F0',          /* Soft Ivory / Warm Alabaster */
+                            card: '#F2EBE3',        /* Sand Warm Nude */
+                            sand: '#E3D7CB',        /* Warm Border Sand */
+                            terracotta: '#C87A54',  /* Warm Terracotta Accent */
+                            terracottaHover: '#B36743',
+                            espresso: '#231613',    /* Deep Dark Chocolate Espresso */
+                            darkCard: '#33221E',    /* Deep Dark Card background */
+                            taupe: '#A68775',       /* Caramel Taupe */
+                            sage: '#7C8C77',        /* Muted Sage Accent */
+                            cream: '#FFFDFB'        /* Pure Cream Highlight */
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'brand-soft': '0 12px 32px -8px rgba(35, 22, 19, 0.08)',
+                        'brand-terracotta': '0 8px 24px -4px rgba(200, 122, 84, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS Styles -->
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF5F0;
+            color: #231613;
+            overflow-x: hidden;
+        }
+
+        .text-terracotta {
+            color: #C87A54;
+        }
+
+        .bg-terracotta-gradient {
+            background: linear-gradient(135deg, #C87A54 0%, #B36743 100%);
+        }
+
+        .bg-ivory-gradient {
+            background: linear-gradient(180deg, #FAF5F0 0%, #F2EBE3 100%);
+        }
+
+        .border-sand-light {
+            border-color: rgba(227, 215, 203, 0.6);
+        }
+
+        /* Delicate image frame arcs from branding imagery */
+        .img-arc-top {
+            border-radius: 120px 120px 24px 24px;
+        }
+        .img-pill {
+            border-radius: 9999px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF5F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #A68775;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-terracotta selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-brand-espresso text-brand-cream text-xs py-2.5 px-4 text-center tracking-wide font-light flex items-center justify-center gap-2 border-b border-brand-sand/20">
+        <span class="inline-block w-2 h-2 rounded-full bg-brand-terracotta animate-ping"></span>
+        <span class="font-light">Santo André • Vila Bastos • Agende seu horário com a Helena Bello</span>
+        <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20consultar%20hor%C3%A1rios." target="_blank" class="underline font-semibold hover:text-brand-terracotta ml-1 hidden sm:inline">
+            Agendar Agora &rarr;
+        </a>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-brand-bg/95 backdrop-blur-md border-b border-brand-sand/60 transition-all duration-300" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-brand-terracotta flex items-center justify-center text-white shadow-brand-terracotta group-hover:scale-105 transition-transform">
+                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="font-serif text-2xl font-semibold tracking-tight text-brand-espresso block leading-none">
+                        Helena Estética
+                    </span>
+                    <span class="text-[10px] tracking-widest uppercase text-brand-taupe font-semibold block mt-1">
+                        Santo André • Est. 1992
+                    </span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brand-espresso">
+                <a href="#sobre" class="hover:text-brand-terracotta transition-colors">Sobre mim</a>
+                <a href="#servicos" class="hover:text-brand-terracotta transition-colors">Tratamentos</a>
+                <a href="#paleta" class="hover:text-brand-terracotta transition-colors">Cuidado & Ciência</a>
+                <a href="#diferenciais" class="hover:text-brand-terracotta transition-colors">Diferenciais</a>
+                <a href="#depoimentos" class="hover:text-brand-terracotta transition-colors">Avaliações (4.9★)</a>
+                <a href="#localizacao" class="hover:text-brand-terracotta transition-colors">Localização</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20com%20a%20Helena." target="_blank" rel="noopener text" class="inline-flex items-center gap-2 bg-brand-terracotta hover:bg-brand-terracottaHover text-white px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all shadow-brand-terracotta transform hover:-translate-y-0.5">
+                    <i data-lucide="calendar" class="w-4 h-4"></i>
+                    <span>Agendar Horário</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-brand-espresso hover:bg-brand-card focus:outline-none" aria-label="Abrir menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-brand-bg border-b border-brand-sand px-4 pt-3 pb-6 space-y-3">
+            <a href="#sobre" class="mobile-link block py-2 text-brand-espresso font-medium">Sobre mim</a>
+            <a href="#servicos" class="mobile-link block py-2 text-brand-espresso font-medium">Tratamentos</a>
+            <a href="#paleta" class="mobile-link block py-2 text-brand-espresso font-medium">Cuidado & Ciência</a>
+            <a href="#diferenciais" class="mobile-link block py-2 text-brand-espresso font-medium">Diferenciais</a>
+            <a href="#depoimentos" class="mobile-link block py-2 text-brand-espresso font-medium">Avaliações (4.9★)</a>
+            <a href="#localizacao" class="mobile-link block py-2 text-brand-espresso font-medium">Localização & Contato</a>
+            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-brand-terracotta text-white font-semibold py-3 rounded-full shadow-brand-terracotta">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Falar no WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative pt-12 pb-20 md:pt-20 md:pb-28 bg-brand-bg overflow-hidden border-b border-brand-sand/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                    
+                    <!-- Left Editorial Hero Typography -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        
+                        <!-- Rating Badge -->
+                        <div class="inline-flex items-center gap-2 bg-brand-card border border-brand-sand px-4 py-1.5 rounded-full shadow-sm text-xs font-semibold text-brand-espresso">
+                            <span class="flex text-brand-terracotta text-xs">
+                                ★★★★★
+                            </span>
+                            <span class="text-brand-taupe">|</span>
+                            <span>4,9 no Google Maps (106 avaliações reais)</span>
+                        </div>
+
+                        <!-- Brand Statement Heading directly inspired by images -->
+                        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-light text-brand-espresso leading-[1.1] tracking-tight">
+                            Sua pele <span class="italic font-normal text-brand-terracotta">respira melhor</span> quando está limpa.
+                        </h1>
+
+                        <!-- Subtitle -->
+                        <p class="text-base sm:text-lg text-brand-espresso/80 font-light max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            Cuidar da pele é começar pelo essencial. Especialista há <strong>32 anos em limpeza de pele profunda</strong>, tratamentos faciais personalizados e estética integrativa em Santo André.
+                        </p>
+
+                        <!-- Highlights Chips -->
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-2 pt-2">
+                            <span class="px-3.5 py-1.5 bg-brand-card border border-brand-sand/80 rounded-full text-xs font-medium text-brand-espresso flex items-center gap-1.5">
+                                <i data-lucide="check" class="w-3.5 h-3.5 text-brand-terracotta"></i> Limpeza de Pele Profunda
+                            </span>
+                            <span class="px-3.5 py-1.5 bg-brand-card border border-brand-sand/80 rounded-full text-xs font-medium text-brand-espresso flex items-center gap-1.5">
+                                <i data-lucide="check" class="w-3.5 h-3.5 text-brand-terracotta"></i> Dermaplaning & Hidragloss
+                            </span>
+                            <span class="px-3.5 py-1.5 bg-brand-card border border-brand-sand/80 rounded-full text-xs font-medium text-brand-espresso flex items-center gap-1.5">
+                                <i data-lucide="check" class="w-3.5 h-3.5 text-brand-terracotta"></i> Microagulhamento
+                            </span>
+                        </div>
+
+                        <!-- Hero Actions -->
+                        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1,%20Helena!%20Gostaria%20de%20agendar%20minha%20consulta." target="_blank" rel="noopener text" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-terracotta hover:bg-brand-terracottaHover text-white font-semibold text-sm tracking-wider uppercase px-8 py-4 rounded-full shadow-brand-terracotta transition-all transform hover:-translate-y-0.5">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                <span>Agende agora seu horário</span>
+                            </a>
+
+                            <a href="#servicos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-cream text-brand-espresso border border-brand-sand font-semibold text-sm px-6 py-4 rounded-full shadow-sm hover:bg-white transition-all">
+                                <span>Conhecer Tratamentos</span>
+                                <i data-lucide="arrow-down-right" class="w-4 h-4 text-brand-terracotta"></i>
+                            </a>
+                        </div>
+
+                        <!-- Address Indicator -->
+                        <p class="text-xs text-brand-taupe flex items-center justify-center lg:justify-start gap-1 pt-2">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-terracotta"></i>
+                            Av. Portugal, 397 - Sl 1303 - Vila Bastos, Santo André - SP
+                        </p>
+
+                    </div>
+
+                    <!-- Right Visual Composition (Inspired by Brand Imagery) -->
+                    <div class="lg:col-span-5 relative">
+                        <div class="relative mx-auto max-w-md lg:max-w-none">
+                            
+                            <!-- Arc shaped image container -->
+                            <div class="relative bg-brand-card p-4 rounded-3xl border border-brand-sand shadow-brand-soft">
+                                <div class="img-arc-top overflow-hidden h-[420px] sm:h-[460px] relative bg-brand-sand">
+                                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=800" alt="Helena Bello - Esteticista Santo André" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent"></div>
+                                    
+                                    <!-- Overlay Caption Card -->
+                                    <div class="absolute bottom-6 left-6 right-6 text-white space-y-1">
+                                        <span class="inline-block px-3 py-1 bg-brand-terracotta text-[10px] font-bold uppercase tracking-wider rounded-full">
+                                            Estética Facial & Corporal
+                                        </span>
+                                        <h3 class="font-serif text-3xl font-normal">Helena Bello</h3>
+                                        <p class="text-xs text-brand-card/90 font-light">Especialista em Pele Profunda • Cosmetóloga</p>
+                                    </div>
+                                </div>
+
+                                <!-- Metric Cards below image -->
+                                <div class="mt-4 grid grid-cols-2 gap-3 text-center">
+                                    <div class="p-3 bg-brand-cream rounded-2xl border border-brand-sand/60">
+                                        <span class="block font-serif text-2xl font-bold text-brand-espresso">+30.000</span>
+                                        <span class="text-[11px] text-brand-taupe uppercase tracking-wider font-semibold">Atendimentos</span>
+                                    </div>
+                                    <div class="p-3 bg-brand-cream rounded-2xl border border-brand-sand/60">
+                                        <span class="block font-serif text-2xl font-bold text-brand-espresso">32 Anos</span>
+                                        <span class="text-[11px] text-brand-taupe uppercase tracking-wider font-semibold">De Tradição</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Badge Pill -->
+                            <div class="absolute -top-4 -left-4 bg-brand-espresso text-brand-cream px-5 py-3 rounded-full shadow-xl border border-brand-sand flex items-center gap-3 hidden sm:flex">
+                                <div class="w-3 h-3 rounded-full bg-brand-terracotta"></div>
+                                <span class="text-xs font-medium tracking-wide">Pequenos cuidados, <strong class="text-brand-terracotta font-serif text-sm">grande diferença.</strong></span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="paleta" class="py-12 bg-brand-card border-b border-brand-sand/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="space-y-1 text-center md:text-left">
+                        <span class="text-xs uppercase tracking-widest text-brand-terracotta font-bold">Identidade & Respeito À Pele</span>
+                        <h2 class="font-serif text-2xl font-semibold text-brand-espresso">Tons de pele, equilíbrio e acolhimento</h2>
+                        <p class="text-xs text-brand-taupe max-w-xl">
+                            Nosso protocolo respeita a diversidade de todos os fototipos (I a VI), combinando cosméticos de alta precisão técnica e escuta sensível.
+                        </p>
+                    </div>
+
+                    <!-- Visual Color Palette Swatches directly matching extracted design -->
+                    <div class="flex items-center gap-2 bg-brand-cream p-3 rounded-2xl border border-brand-sand shadow-sm">
+                        <div class="text-center px-2">
+                            <div class="w-8 h-8 rounded-full bg-[#FAF5F0] border border-brand-sand mx-auto shadow-inner"></div>
+                            <span class="text-[10px] text-brand-espresso font-medium block mt-1">Marfim</span>
+                        </div>
+                        <div class="text-center px-2">
+                            <div class="w-8 h-8 rounded-full bg-[#E8DFD5] border border-brand-sand mx-auto shadow-inner"></div>
+                            <span class="text-[10px] text-brand-espresso font-medium block mt-1">Areia</span>
+                        </div>
+                        <div class="text-center px-2">
+                            <div class="w-8 h-8 rounded-full bg-[#C87A54] mx-auto shadow-sm"></div>
+                            <span class="text-[10px] text-brand-espresso font-medium block mt-1">Terracota</span>
+                        </div>
+                        <div class="text-center px-2">
+                            <div class="w-8 h-8 rounded-full bg-[#7C8C77] mx-auto shadow-sm"></div>
+                            <span class="text-[10px] text-brand-espresso font-medium block mt-1">Sálvia</span>
+                        </div>
+                        <div class="text-center px-2">
+                            <div class="w-8 h-8 rounded-full bg-[#231613] mx-auto shadow-sm"></div>
+                            <span class="text-[10px] text-brand-espresso font-medium block mt-1">Espresso</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="py-20 bg-brand-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Photo & Editorial Quote Card -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-brand-card p-8 rounded-3xl border border-brand-sand shadow-brand-soft space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-16 h-16 rounded-full bg-brand-terracotta text-white font-serif text-2xl font-bold flex items-center justify-center border-2 border-brand-sand">
+                                    HB
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-2xl font-bold text-brand-espresso">Helena Bello</h3>
+                                    <p class="text-xs text-brand-taupe font-semibold">Esteticista Responsável em Santo André</p>
+                                    <span class="inline-block mt-1 text-[10px] font-bold uppercase tracking-wider bg-brand-cream text-brand-terracotta px-3 py-1 rounded-full border border-brand-sand">
+                                        Especialista há 32 Anos
+                                    </span>
+                                </div>
+                            </div>
+
+                            <p class="font-serif text-xl italic text-brand-espresso leading-relaxed border-l-2 border-brand-terracotta pl-4 py-1">
+                                "A limpeza de pele não vai além da estética: ela devolve vitalidade, conforto e equilíbrio para quem você é."
+                            </p>
+
+                            <!-- Inclusive Business Tags -->
+                            <div class="space-y-2 pt-2 border-t border-brand-sand/60">
+                                <div class="flex items-center gap-2 text-xs text-brand-espresso">
+                                    <i data-lucide="heart" class="w-4 h-4 text-brand-terracotta"></i>
+                                    <span>Empresa que acolhe a comunidade LGBTQ+</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-xs text-brand-espresso">
+                                    <i data-lucide="user-check" class="w-4 h-4 text-brand-terracotta"></i>
+                                    <span>Se identifica como empresa de empreendedoras</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Narrative -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-block px-3.5 py-1 bg-brand-card text-brand-terracotta rounded-full text-xs font-bold uppercase tracking-widest border border-brand-sand">
+                            Tradição & Sensibilidade
+                        </div>
+
+                        <h2 class="font-serif text-3xl sm:text-5xl font-light text-brand-espresso leading-tight">
+                            Atendimento individualizado e seguro no coração do ABC Paulista
+                        </h2>
+
+                        <p class="text-brand-espresso/80 leading-relaxed text-base sm:text-lg">
+                            Com mais de <strong>30.000 atendimentos realizados</strong> ao longo de 32 anos de dedicação em Santo André, a Helena Estética se destaca por fugir de protocolos engessados de franquias.
+                        </p>
+
+                        <p class="text-brand-espresso/70 leading-relaxed text-sm sm:text-base">
+                            Cada procedimento é precedido por uma avaliação cuidadosa da textura, porosidade e sensibilidade da sua pele. Entendemos o que a sua pele precisa no momento — seja desintoxicação profunda, hidratação celular, suavização de manchas ou estímulo de colágeno.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-5 rounded-2xl bg-brand-cream border border-brand-sand shadow-sm">
+                                <div class="w-9 h-9 rounded-xl bg-brand-card flex items-center justify-center text-brand-terracotta mb-3">
+                                    <i data-lucide="sparkle" class="w-5 h-5"></i>
+                                </div>
+                                <h4 class="font-serif text-lg font-bold text-brand-espresso mb-1">Extração Precisa</h4>
+                                <p class="text-xs text-brand-taupe leading-relaxed">Remoção delicada de cravos e miliuns sem traumatizar o tecido cutâneo.</p>
+                            </div>
+
+                            <div class="p-5 rounded-2xl bg-brand-cream border border-brand-sand shadow-sm">
+                                <div class="w-9 h-9 rounded-xl bg-brand-card flex items-center justify-center text-brand-terracotta mb-3">
+                                    <i data-lucide="flower" class="w-5 h-5"></i>
+                                </div>
+                                <h4 class="font-serif text-lg font-bold text-brand-espresso mb-1">Terapia Integrativa</h4>
+                                <p class="text-xs text-brand-taupe leading-relaxed">Harmonização através de Barras de Access para alívio de estresse e tensão.</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4">
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20seu%20trabalho." target="_blank" class="inline-flex items-center gap-2 text-brand-terracotta font-bold border-b-2 border-brand-terracotta pb-1 hover:text-brand-terracottaHover transition-colors">
+                                <span>Agende sua consulta presencial na Vila Bastos</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="py-20 bg-brand-card border-y border-brand-sand/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
+                    <div class="inline-block px-3.5 py-1 bg-brand-cream text-brand-terracotta rounded-full text-xs font-bold uppercase tracking-widest border border-brand-sand">
+                        Procedimentos Faciais & Corporais
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-light text-brand-espresso">
+                        Qual cuidado sua pele está pedindo agora?
+                    </h2>
+                    <p class="text-brand-taupe text-sm sm:text-base">
+                        Protocolos desenhados para renovar a textura, o viço e a luminosidade natural do seu rosto.
+                    </p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="flex flex-wrap justify-center gap-2 mb-10" id="servicesFilter">
+                    <button class="filter-btn active bg-brand-terracotta text-white px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all shadow-brand-terracotta" data-category="todos">
+                        Todos os Procedimentos
+                    </button>
+                    <button class="filter-btn bg-brand-cream hover:bg-brand-bg text-brand-espresso border border-brand-sand px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all" data-category="facial">
+                        Estética Facial
+                    </button>
+                    <button class="filter-btn bg-brand-cream hover:bg-brand-bg text-brand-espresso border border-brand-sand px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all" data-category="sobrancelha">
+                        Design & Lábios
+                    </button>
+                    <button class="filter-btn bg-brand-cream hover:bg-brand-bg text-brand-espresso border border-brand-sand px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all" data-category="corporal">
+                        Corporal & Mente
+                    </button>
+                </div>
+
+                <!-- Services Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1: Limpeza de Pele Profunda -->
+                    <div class="service-card group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-brand-soft hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="facial">
+                        <div>
+                            <div class="h-52 bg-brand-sand relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1512290900676-26c2bfb9646c?auto=format&fit=crop&q=80&w=600" alt="Limpeza de pele profunda em Santo André" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 right-4 bg-brand-espresso text-brand-cream text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">
+                                    Mais Procurado
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <div class="flex items-center gap-2 text-brand-terracotta text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                    <span>Higiene & Renovação</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso">Limpeza de Pele Profunda</h3>
+                                <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                    Extração delicada de cravos e miliuns, desintoxicação de poros com vapor de ozônio, alta frequência antisséptica e máscara calmante sob medida.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-brand-sand/40 mt-4 flex items-center justify-between">
+                            <span class="text-xs text-brand-taupe font-medium">Sessão individualizada</span>
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20Limpeza%20de%20Pele%20Profunda." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-terracotta hover:text-brand-terracottaHover">
+                                <span>Agendar</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Dermaplaning -->
+                    <div class="service-card group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-brand-soft hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="facial">
+                        <div>
+                            <div class="h-52 bg-brand-sand relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=600" alt="Dermaplaning em Santo André" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 right-4 bg-brand-terracotta text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">
+                                    Toque de Seda
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <div class="flex items-center gap-2 text-brand-terracotta text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="feather" class="w-4 h-4"></i>
+                                    <span>"Não é só sobre pelos"</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso">Dermaplaning</h3>
+                                <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                    Remoção de células mortas e da lanugem facial. Garante textura uniforme, viço imediato e potencializa a absorção de cosméticos.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-brand-sand/40 mt-4 flex items-center justify-between">
+                            <span class="text-xs text-brand-taupe font-medium">Textura & Brilho Natural</span>
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Tenho%20interesse%20em%20agendar%20Dermaplaning." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-terracotta hover:text-brand-terracottaHover">
+                                <span>Agendar</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Microagulhamento -->
+                    <div class="service-card group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-brand-soft hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="facial">
+                        <div>
+                            <div class="h-52 bg-brand-sand relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=600" alt="Microagulhamento em Santo André" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <div class="flex items-center gap-2 text-brand-terracotta text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                                    <span>"Textura também se trata"</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso">Microagulhamento com Propósito</h3>
+                                <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                    Estímulo profundo e controlado para síntese de colágeno. Atenua cicatrizes de acne, poros dilatados e linhas finas de expressão.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-brand-sand/40 mt-4 flex items-center justify-between">
+                            <span class="text-xs text-brand-taupe font-medium">Com ativos concentrados</span>
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20Microagulhamento." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-terracotta hover:text-brand-terracottaHover">
+                                <span>Agendar</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Peeling & Jato de Plasma -->
+                    <div class="service-card group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-brand-soft hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="facial">
+                        <div>
+                            <div class="h-52 bg-brand-sand relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&q=80&w=600" alt="Peeling e Jato de plasma em Santo André" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <div class="flex items-center gap-2 text-brand-terracotta text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="zap" class="w-4 h-4"></i>
+                                    <span>"Renovar e Hidratar"</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso">Peeling & Jato de Plasma</h3>
+                                <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                    Renovação celular intensa para suavização de manchas, uniformização da tonalidade e firmeza pálpebral.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-brand-sand/40 mt-4 flex items-center justify-between">
+                            <span class="text-xs text-brand-taupe font-medium">Com avaliação prévia</span>
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20Peelings%20e%20Jato%20de%20Plasma." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-terracotta hover:text-brand-terracottaHover">
+                                <span>Agendar</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Hidragloss & Design de Sobrancelha -->
+                    <div class="service-card group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-brand-soft hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="sobrancelha">
+                        <div>
+                            <div class="h-52 bg-brand-sand relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&q=80&w=600" alt="Hidragloss e Design de sobrancelha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <div class="flex items-center gap-2 text-brand-terracotta text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="smile" class="w-4 h-4"></i>
+                                    <span>"Lábios com viço, não exagero"</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso">Hidragloss & Sobrancelhas</h3>
+                                <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                    Super hidratação com brilho e cor natural nos lábios + Design de sobrancelha personalizado (com opção de henna/tintura).
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-brand-sand/40 mt-4 flex items-center justify-between">
+                            <span class="text-xs text-brand-taupe font-medium">Harmonia do Rosto</span>
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Quero%20agendar%20Hidragloss%20ou%20Design%20de%20Sobrancelha." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-terracotta hover:text-brand-terracottaHover">
+                                <span>Agendar</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Drenagem, Massagem & Barras de Access -->
+                    <div class="service-card group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-brand-soft hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-category="corporal">
+                        <div>
+                            <div class="h-52 bg-brand-sand relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=600" alt="Drenagem linfática e Barras de Access em Santo André" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <div class="flex items-center gap-2 text-brand-terracotta text-xs font-bold uppercase tracking-wider">
+                                    <i data-lucide="heart" class="w-4 h-4"></i>
+                                    <span>Relaxamento & Modelagem</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso">Drenagem & Barras de Access</h3>
+                                <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                    Massagens modeladoras e drenagem linfática para desintoxicação corporal + Terapia integrativa de Barras de Access.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-brand-sand/40 mt-4 flex items-center justify-between">
+                            <span class="text-xs text-brand-taupe font-medium">Cuidado Mente & Corpo</span>
+                            <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20Massagens%20e%20Barras%20de%20Access." target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-terracotta hover:text-brand-terracottaHover">
+                                <span>Agendar</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Dark Espresso Banner CTA -->
+                <div class="mt-14 bg-brand-espresso text-brand-cream rounded-3xl p-8 sm:p-10 text-center sm:flex sm:items-center sm:justify-between sm:text-left gap-6 border border-brand-sand/30 shadow-2xl">
+                    <div class="space-y-2 mb-6 sm:mb-0">
+                        <span class="text-brand-terracotta text-xs font-bold uppercase tracking-widest">Avaliação Personalizada</span>
+                        <h4 class="font-serif text-2xl sm:text-3xl font-light">Em dúvida sobre qual o procedimento ideal para você?</h4>
+                        <p class="text-xs sm:text-sm text-brand-sand/80">Converse diretamente com a Helena pelo WhatsApp e receba uma orientação inicial sem compromisso.</p>
+                    </div>
+                    <a href="https://wa.me/5511998332269?text=Ol%C3%A1,%20Helena!%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20sobre%20meu%20tipo%20de%20pele." target="_blank" class="inline-flex items-center justify-center gap-2 bg-brand-terracotta hover:bg-brand-terracottaHover text-white font-semibold px-8 py-4 rounded-full text-xs uppercase tracking-wider transition-all whitespace-nowrap shadow-brand-terracotta">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Falar com a Helena</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="diferenciais" class="py-20 bg-brand-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-terracotta">Por que nos escolher</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-light text-brand-espresso">
+                        O compromisso de quem cuida da sua pele há 32 anos
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1 -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft hover:-translate-y-1 transition-transform">
+                        <span class="font-serif text-3xl font-bold text-brand-terracotta block mb-4">01</span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Tradição Ininterrupta</h3>
+                        <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                            Aperfeiçoamento constante de técnicas de higienização, extração suave e biossegurança rigorosa em Santo André desde 1992.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft hover:-translate-y-1 transition-transform">
+                        <span class="font-serif text-3xl font-bold text-brand-terracotta block mb-4">02</span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Escuta Sem Pressa</h3>
+                        <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                            Agendamentos espaçados para ouvir suas dúvidas, analisar seus hábitos diários e oferecer um atendimento acolhedor.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft hover:-translate-y-1 transition-transform">
+                        <span class="font-serif text-3xl font-bold text-brand-terracotta block mb-4">03</span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Cosméticos de Alta Linha</h3>
+                        <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                            Produtos regulamentados e com alta concentração de ativos testados para maximizar resultados sem agressão.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft hover:-translate-y-1 transition-transform">
+                        <span class="font-serif text-3xl font-bold text-brand-terracotta block mb-4">04</span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Preço Justo & Honesto</h3>
+                        <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                            Como destacam nossas clientes nas avaliações do Google: "Vale cada centavo". Transparência total sem custos surpresa.
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft hover:-translate-y-1 transition-transform">
+                        <span class="font-serif text-3xl font-bold text-brand-terracotta block mb-4">05</span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Respeito a Todos os Tons</h3>
+                        <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                            Análise minuciosa da resposta melanínica para evitar hiperpigmentação pós-inflamatória em qualquer fototipo.
+                        </p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft hover:-translate-y-1 transition-transform">
+                        <span class="font-serif text-3xl font-bold text-brand-terracotta block mb-4">06</span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Espaço Seguro & Privativo</h3>
+                        <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                            Atendimento em consultório comercial na Av. Portugal com portaria, segurança, ar-condicionado e total privacidade.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="depoimentos" class="py-20 bg-brand-card border-t border-brand-sand/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-brand-cream text-brand-espresso rounded-full text-xs font-bold uppercase tracking-widest border border-brand-sand">
+                        <span class="text-brand-terracotta">★★★★★</span>
+                        <span>4,9 / 5,0 no Google Maps (106 avaliações)</span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-light text-brand-espresso">
+                        A opinião de quem confia na Helena
+                    </h2>
+                    <p class="text-brand-taupe text-sm sm:text-base">
+                        Depoimentos reais extraídos diretamente do nosso perfil verificado do Google.
+                    </p>
+                </div>
+
+                <!-- Highlight Quote Pills -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                    <div class="bg-brand-cream p-6 rounded-2xl border border-brand-sand text-center shadow-sm">
+                        <p class="font-serif text-lg italic text-brand-espresso">"Seus serviços nunca deixam a desejar, o preço é justo, vale cada centavo."</p>
+                    </div>
+                    <div class="bg-brand-cream p-6 rounded-2xl border border-brand-sand text-center shadow-sm">
+                        <p class="font-serif text-lg italic text-brand-espresso">"Os bons resultados também foram notados ao final de cada tratamento!"</p>
+                    </div>
+                    <div class="bg-brand-cream p-6 rounded-2xl border border-brand-sand text-center shadow-sm">
+                        <p class="font-serif text-lg italic text-brand-espresso">"Profissional competente e produtos de qualidade. Atendimento excelente."</p>
+                    </div>
+                </div>
+
+                <!-- Reviews Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Review 1: Adriano Brito -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-brand-terracotta text-white font-bold flex items-center justify-center text-xs">
+                                        AB
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-brand-espresso text-sm">Adriano Brito</h4>
+                                        <span class="text-[11px] text-brand-taupe block">Local Guide • Cliente há quase 10 anos</span>
+                                    </div>
+                                </div>
+                                <span class="text-brand-terracotta text-xs">★★★★★</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                "Sou cliente da Helena há quase 10 anos por indicação de uma pessoa de confiança. Profissionalismo, técnica de massagens modeladoras, drenagem linfática, limpeza de pele, pedicure, sobrancelha e terapia humanizada e espiritualizada de brinde..."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-brand-sand/50 flex items-center justify-between text-[11px] text-brand-taupe">
+                            <span>Avaliado no Google</span>
+                            <span class="text-brand-terracotta font-semibold">Cliente Fiel</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2: Heloisa Helena Moreira Bello -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-brand-terracotta text-white font-bold flex items-center justify-center text-xs">
+                                        HH
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-brand-espresso text-sm">Heloisa Helena Moreira</h4>
+                                        <span class="text-[11px] text-brand-taupe block">Cliente Recorrente</span>
+                                    </div>
+                                </div>
+                                <span class="text-brand-terracotta text-xs">★★★★★</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                "Excelente profissional, realmente conhece o que está fazendo, entende bem das técnicas bem como dos produtos utilizados nos procedimentos. Amei o resultado. Super recomendo."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-brand-sand/50 flex items-center justify-between text-[11px] text-brand-taupe">
+                            <span>Avaliado no Google</span>
+                            <span class="text-brand-terracotta font-semibold">Verificado</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3: Deise Tampelini -->
+                    <div class="bg-brand-cream p-8 rounded-3xl border border-brand-sand shadow-brand-soft flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-brand-terracotta text-white font-bold flex items-center justify-center text-xs">
+                                        DT
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-brand-espresso text-sm">Deise Tampelini</h4>
+                                        <span class="text-[11px] text-brand-taupe block">Local Guide</span>
+                                    </div>
+                                </div>
+                                <span class="text-brand-terracotta text-xs">★★★★★</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-brand-espresso/80 leading-relaxed">
+                                "Gostei muito do atendimento atencioso desde o primeiro contato. Os tratamentos que realizei (limpeza de pele e peeling) também foram feitos com muito cuidado, ao longo das sessões me era explicado os procedimentos..."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-brand-sand/50 flex items-center justify-between text-[11px] text-brand-taupe">
+                            <span>Avaliado no Google</span>
+                            <span class="text-brand-terracotta font-semibold">Verificado</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="localizacao" class="py-20 bg-brand-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Contact Info Details -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="inline-block px-3.5 py-1 bg-brand-card text-brand-terracotta rounded-full text-xs font-bold uppercase tracking-widest border border-brand-sand">
+                            Localização & Atendimento
+                        </div>
+
+                        <h2 class="font-serif text-3xl sm:text-5xl font-light text-brand-espresso">
+                            Venha nos visitar em Santo André
+                        </h2>
+
+                        <p class="text-brand-espresso/80 text-sm sm:text-base leading-relaxed">
+                            Consultório localizado no bairro Vila Bastos, em um edifício comercial seguro com estacionamento conveniente.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            
+                            <!-- Address Card -->
+                            <div class="flex items-start gap-4 p-5 rounded-2xl bg-brand-cream border border-brand-sand shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-brand-card flex items-center justify-center text-brand-terracotta flex-shrink-0 mt-0.5">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-lg font-bold text-brand-espresso">Endereço Completo</h4>
+                                    <p class="text-xs text-brand-espresso/80 mt-1 leading-relaxed">
+                                        Av. Portugal, 397 - Sala 1303<br>
+                                        Vila Bastos, Santo André - SP<br>
+                                        CEP 09040-010 (Edifício Comercial)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Opening Hours -->
+                            <div class="flex items-start gap-4 p-5 rounded-2xl bg-brand-cream border border-brand-sand shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-brand-card flex items-center justify-center text-brand-terracotta flex-shrink-0 mt-0.5">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-lg font-bold text-brand-espresso">Horário de Funcionamento</h4>
+                                    <p class="text-xs text-brand-espresso/80 mt-1">
+                                        Segunda a Sábado • Atendimento com Hora Marcada<br>
+                                        <span class="inline-block mt-1 font-semibold text-brand-terracotta">
+                                            Aberto · Fecha às 19:00
+                                        </span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Direct Phone / WhatsApp -->
+                            <div class="flex items-start gap-4 p-5 rounded-2xl bg-brand-cream border border-brand-sand shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-brand-card flex items-center justify-center text-brand-terracotta flex-shrink-0 mt-0.5">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-lg font-bold text-brand-espresso">Telefone / WhatsApp Directo</h4>
+                                    <p class="text-sm font-semibold text-brand-espresso mt-1">
+                                        (11) 99833-2269
+                                    </p>
+                                    <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" class="inline-block mt-2 text-xs font-bold text-brand-terracotta hover:underline uppercase tracking-wider">
+                                        Iniciar conversa no WhatsApp &rarr;
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right Google Map Embed -->
+                    <div class="lg:col-span-7">
+                        <div class="rounded-3xl overflow-hidden shadow-brand-soft border-4 border-brand-cream bg-brand-sand h-[420px] sm:h-[480px]">
+                            <iframe 
+                                title="Localização da Helena Estética em Santo André"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.673823725458!2d-46.5369!3d-23.6644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce42d99d25edb5%3A0x6b8ddc0ad9fef062!2sAv.%20Portugal%2C%20397%20-%20Vila%20Bastos%2C%20Santo%20Andr%C3%A9%20-%20SP%2C%2009040-010!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                                class="w-full h-full border-0" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="py-16 bg-brand-card border-t border-brand-sand/60">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center mb-12 space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-terracotta">Tire suas dúvidas</span>
+                    <h2 class="font-serif text-3xl font-bold text-brand-espresso">Perguntas Frequentes</h2>
+                </div>
+
+                <div class="space-y-4" id="faqAccordion">
+                    
+                    <div class="bg-brand-cream rounded-2xl border border-brand-sand overflow-hidden shadow-sm">
+                        <button class="faq-btn w-full p-5 text-left flex justify-between items-center font-serif text-lg font-bold text-brand-espresso focus:outline-none">
+                            <span>A limpeza de pele profunda causa dor ou marcas?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-brand-terracotta transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-brand-espresso/80 leading-relaxed border-t border-brand-sand/40 pt-3">
+                            Utilizamos emolientes de alta qualidade com aquecimento controlado para dilatar os poros de forma suave. A extração é manual e delicada para evitar dores intensas ou lesões permanentes na pele.
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-cream rounded-2xl border border-brand-sand overflow-hidden shadow-sm">
+                        <button class="faq-btn w-full p-5 text-left flex justify-between items-center font-serif text-lg font-bold text-brand-espresso focus:outline-none">
+                            <span>Com qual frequência devo realizar a limpeza de pele?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-brand-terracotta transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-brand-espresso/80 leading-relaxed border-t border-brand-sand/40 pt-3">
+                            Em geral, o intervalo ideal coincide com o ciclo de renovação celular (a cada 30 a 45 dias). Peles acneicas podem requerer sessões mais aproximadas no início do protocolo.
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-cream rounded-2xl border border-brand-sand overflow-hidden shadow-sm">
+                        <button class="faq-btn w-full p-5 text-left flex justify-between items-center font-serif text-lg font-bold text-brand-espresso focus:outline-none">
+                            <span>Posso fazer Dermaplaning ou Microagulhamento na mesma época?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-brand-terracotta transition-transform duration-300"></i>
+                        </button>
+                        <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-brand-espresso/80 leading-relaxed border-t border-brand-sand/40 pt-3">
+                            Sim! Muitos procedimentos se complementam perfeitamente. Na sua avaliação inicial, definimos o cronograma de associação mais adequado para maximizar a regeneração cutânea.
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="py-20 bg-brand-espresso text-brand-cream relative overflow-hidden border-t border-brand-sand/30">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
+                <span class="inline-block px-4 py-1.5 bg-brand-darkCard text-brand-terracotta rounded-full text-xs font-bold tracking-widest uppercase border border-brand-sand/20">
+                    Sua Pele em Mãos Experientes
+                </span>
+                <h2 class="font-serif text-3xl sm:text-6xl font-light leading-tight">
+                    Agende sua sessão e sinta a diferença de 32 anos de dedicação.
+                </h2>
+                <p class="text-brand-sand/80 max-w-2xl mx-auto text-sm sm:text-base font-light">
+                    Escolha o melhor dia e horário via WhatsApp para cuidar de você no coração de Santo André.
+                </p>
+                <div class="pt-4">
+                    <a href="https://wa.me/5511998332269?text=Ol%C3%A1!%20Quero%20agendar%20meu%20hor%C3%A1rio%20com%20a%20Helena." target="_blank" class="inline-flex items-center gap-3 bg-brand-terracotta hover:bg-brand-terracottaHover text-white font-semibold text-xs sm:text-sm uppercase tracking-wider px-9 py-4 rounded-full shadow-2xl transition-all transform hover:scale-105">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Falar com a Helena no WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-espresso text-brand-sand/70 py-12 border-t border-brand-sand/20 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <div class="space-y-3 md:col-span-2">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-full bg-brand-terracotta flex items-center justify-center text-white">
+                            <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        </div>
+                        <span class="font-serif text-xl font-bold text-brand-cream">Helena Estética Santo André</span>
+                    </div>
+                    <p class="text-brand-sand/70 text-xs max-w-sm leading-relaxed">
+                        Especialista há mais de 32 anos em limpeza de pele profunda, dermaplaning, microagulhamento e procedimentos corporais em Vila Bastos, Santo André.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-brand-cream text-xs uppercase tracking-widest mb-3">Links Rápidos</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#sobre" class="hover:text-brand-terracotta transition-colors">Sobre a Helena</a></li>
+                        <li><a href="#servicos" class="hover:text-brand-terracotta transition-colors">Tratamentos Faciais</a></li>
+                        <li><a href="#diferenciais" class="hover:text-brand-terracotta transition-colors">Diferenciais</a></li>
+                        <li><a href="#depoimentos" class="hover:text-brand-terracotta transition-colors">Avaliações do Google</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-brand-cream text-xs uppercase tracking-widest mb-3">Contato & Endereço</h5>
+                    <p class="text-brand-sand/70 leading-relaxed">
+                        Av. Portugal, 397 - Sala 1303<br>
+                        Vila Bastos, Santo André - SP<br>
+                        WhatsApp: (11) 99833-2269
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-brand-sand/20 flex flex-col sm:flex-row items-center justify-between text-xs text-brand-sand/50 gap-4">
+                <p>&copy; <span id="currentYear"></span> Helena Estética Santo André. Todos os direitos reservados.</p>
+                <p class="text-[11px]">Empresa inclusiva que acolhe a comunidade LGBTQ+ • Vila Bastos, Santo André</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp CTA Button -->
+    <a href="https://wa.me/5511998332269?text=Ol%C3%A1,%20Helena!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener text" class="fixed bottom-6 right-6 z-50 bg-brand-terracotta hover:bg-brand-terracottaHover text-white p-4 rounded-full shadow-brand-terracotta transition-all duration-300 transform hover:scale-110 flex items-center justify-center group" aria-label="Atendimento via WhatsApp">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+        <span class="absolute right-full mr-3 bg-brand-espresso text-white text-xs font-semibold px-3 py-1.5 rounded-lg whitespace-nowrap shadow-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none hidden sm:block">
+            Agendar no WhatsApp
+        </span>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize Lucide Icons
+            lucide.createIcons();
+
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // Mobile menu drawer toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                document.querySelectorAll('.mobile-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Services filter logic
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const serviceCards = document.querySelectorAll('.service-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-brand-terracotta', 'text-white', 'shadow-brand-terracotta');
+                        b.classList.add('bg-brand-cream', 'text-brand-espresso');
+                    });
+
+                    btn.classList.add('active', 'bg-brand-terracotta', 'text-white', 'shadow-brand-terracotta');
+                    btn.classList.remove('bg-brand-cream', 'text-brand-espresso');
+
+                    const targetCat = btn.getAttribute('data-category');
+
+                    serviceCards.forEach(card => {
+                        const cardCat = card.getAttribute('data-category');
+                        if (targetCat === 'todos' || cardCat === targetCat) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Accordion logic for FAQ
+            const faqBtns = document.querySelectorAll('.faq-btn');
+            faqBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('[data-lucide="chevron-down"]');
+                    const isHidden = content.classList.contains('hidden');
+                    
+                    document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                    document.querySelectorAll('.faq-btn [data-lucide="chevron-down"]').forEach(i => i.style.transform = 'rotate(0deg)');
+
+                    if (isHidden) {
+                        content.classList.remove('hidden');
+                        if (icon) icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
